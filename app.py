@@ -156,7 +156,7 @@ st.markdown("---")
 
 # ---------------- MONTHLY SALES TREND ----------------
 monthly_sales = filtered_df.groupby(
-    pd.Grouper(key="Order Date", freq="M")
+   pd.Grouper(key="Order Date", freq="MS")
 )["Sales"].sum().reset_index()
 
 fig_line = px.line(
